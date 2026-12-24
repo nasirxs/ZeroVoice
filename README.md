@@ -182,7 +182,8 @@ requires it. The consent record is a safeguard, not legal proof: you are respons
 
 ## Contributing
 
-Bug reports and pull requests are welcome. Before you open a pull request:
+Bug reports and pull requests are welcome. The [contributing guide](CONTRIBUTING.md) explains how to report a bug
+safely and which tests cover which part of the app. Before you open a pull request:
 
 - Run the tests that cover your change ([how to test](docs/SETUP.md#run-the-tests)).
 - Never commit voice recordings, speaker embeddings, projects, models or generated audio.
