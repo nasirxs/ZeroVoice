@@ -1,0 +1,64 @@
+{
+  "_comment": "Zero Voice mastering presets. Loudness targets in LUFS (integrated), true peak in dBTP. 'mono' targets apply to mono files, 'stereo' to dual-mono stereo (same perceived loudness: stereo = mono + 3 LU). EQ bands: type peak|lowshelf|highshelf, f Hz, g dB, q. Compressor: threshold dBFS after pre-gain to -20 LUFS, ratio, attack/release ms, makeup dB. deess: intensity 0-1 (0 = off).",
+  "studio_voice": {
+    "label": "Studio Voice",
+    "description": "Clean, natural, minimal coloration. Gentle leveling for narration and voice-over.",
+    "lufs": {"mono": -19.0, "stereo": -16.0},
+    "true_peak": -1.0,
+    "highpass_hz": 70,
+    "eq": [
+      {"type": "peak", "f": 250, "g": -1.5, "q": 1.0},
+      {"type": "highshelf", "f": 10000, "g": 1.0, "q": 0.7}
+    ],
+    "deess": 0.25,
+    "compressor": {"threshold": -24, "ratio": 2.0, "attack": 15, "release": 150, "makeup": 0},
+    "default_channels": "mono"
+  },
+  "podcast_pro": {
+    "label": "Podcast Pro",
+    "description": "Warm, present and consistent. Podcast loudness standard (-19 LUFS mono / -16 LUFS stereo).",
+    "lufs": {"mono": -19.0, "stereo": -16.0},
+    "true_peak": -1.0,
+    "highpass_hz": 80,
+    "eq": [
+      {"type": "lowshelf", "f": 120, "g": 1.5, "q": 0.7},
+      {"type": "peak", "f": 300, "g": -2.0, "q": 1.0},
+      {"type": "peak", "f": 3200, "g": 2.0, "q": 1.0},
+      {"type": "highshelf", "f": 10000, "g": 1.5, "q": 0.7}
+    ],
+    "deess": 0.4,
+    "compressor": {"threshold": -26, "ratio": 3.0, "attack": 10, "release": 120, "makeup": 0},
+    "default_channels": "stereo"
+  },
+  "youtube_ready": {
+    "label": "YouTube Ready",
+    "description": "Clear and forward for video. -14 LUFS (YouTube reference).",
+    "lufs": {"mono": -14.0, "stereo": -14.0},
+    "true_peak": -1.0,
+    "highpass_hz": 85,
+    "eq": [
+      {"type": "peak", "f": 300, "g": -2.5, "q": 1.0},
+      {"type": "peak", "f": 3500, "g": 2.5, "q": 0.9},
+      {"type": "highshelf", "f": 9000, "g": 2.0, "q": 0.7}
+    ],
+    "deess": 0.45,
+    "compressor": {"threshold": -27, "ratio": 3.5, "attack": 8, "release": 100, "makeup": 0},
+    "default_channels": "stereo"
+  },
+  "viral_hook": {
+    "label": "Viral Hook",
+    "description": "Punchy, dense, attention-grabbing intros/shorts. -14 LUFS with heavier compression and presence.",
+    "lufs": {"mono": -14.0, "stereo": -14.0},
+    "true_peak": -1.0,
+    "highpass_hz": 90,
+    "eq": [
+      {"type": "lowshelf", "f": 150, "g": 2.0, "q": 0.7},
+      {"type": "peak", "f": 350, "g": -3.0, "q": 1.0},
+      {"type": "peak", "f": 4000, "g": 3.5, "q": 0.9},
+      {"type": "highshelf", "f": 11000, "g": 2.5, "q": 0.7}
+    ],
+    "deess": 0.55,
+    "compressor": {"threshold": -30, "ratio": 5.0, "attack": 5, "release": 80, "makeup": 0},
+    "default_channels": "stereo"
+  }
+}

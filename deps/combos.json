@@ -1,0 +1,23 @@
+{
+ "schema": "zerovoice.combos/1",
+ "_note": "Validated dependency combinations. Zero Voice installs and updates only these; upstream releases are shown for information and are never installed until added here after validation.",
+ "combos": [
+  {"id": "core-2026.12", "component": "core", "channel": "stable", "lock": "app.runtime.lock.txt",
+   "versions": {"python": "3.12.16", "pyside6-essentials": "6.11.3", "numpy": "2.5.5", "soundfile": "0.13.1", "sounddevice": "0.5.6"},
+   "validated": "2026-12-15: full app test suites (Phases 6A-6H-A), Windows 11 x64", "changelog": "First validated set."},
+  {"id": "tts-2026.12", "component": "tts", "channel": "stable", "lock": "qwen3tts.lock.txt",
+   "versions": {"python": "3.12.16", "torch": "2.11.0+cu130", "cuda": "13.0 (cuDNN 9.19, in the torch wheel)", "transformers": "4.57.3", "accelerate": "1.12.0", "qwen-tts": "0.1.1"},
+   "requires_driver": 580.0,
+   "validated": "2026-12: generation, cloning, regeneration, VoiceDesign, OpenVoice accent takes (RTX 3080 10 GB, driver 621.01)", "changelog": "First validated set."},
+  {"id": "tts-2026.12-lean", "component": "tts", "channel": "experimental", "lock": "qwen3tts.no-gradio.txt",
+   "versions": {"python": "3.12.16", "torch": "2.11.0+cu130", "transformers": "4.57.3", "qwen-tts": "0.1.1", "gradio": "not installed"},
+   "requires_driver": 580.0,
+   "validated": "partial: bit-identical seeded generation (6R-B). VoiceDesign, OpenVoice accent takes, Inspector and batch NOT yet verified.",
+   "warnings": ["Experimental: 36 packages of the qwen-tts web demo (Gradio, FastAPI, ...) are left out (149 MB). Optional features listed above are not yet validated with this set."],
+   "changelog": "Removes the qwen-tts demo web UI dependencies."},
+  {"id": "whisper-2026.12", "component": "whisper", "channel": "stable", "lock": "whisper.lock.txt",
+   "versions": {"python": "3.12.16", "faster-whisper": "1.2.1", "ctranslate2": "4.9.2", "nvidia-cublas-cu12": "12.9.1.4", "nvidia-cudnn-cu12": "9.29.0.40"},
+   "requires_driver": 525.0,
+   "validated": "2026-12: GPU float16 and CPU int8 transcription, translation, Inspector (Phases 3D, 6Q)", "changelog": "First validated set."}
+ ]
+}

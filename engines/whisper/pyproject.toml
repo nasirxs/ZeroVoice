@@ -1,0 +1,18 @@
+﻿[project]
+name = "zerovoice-whisper"
+version = "0.1.0"
+description = "Isolated Faster Whisper (CTranslate2) env for the Zero Voice Quality Inspector"
+requires-python = "==3.12.*"
+dependencies = [
+    "faster-whisper==1.2.1",          # MIT, SYSTRAN
+    "ctranslate2==4.9.2",             # MIT, OpenNMT; built for CUDA 12 + cuDNN 9
+    "nvidia-cublas-cu12==12.9.1.4",   # NVIDIA official runtime wheel (NVIDIA EULA, redistributable runtime)
+    "nvidia-cudnn-cu12==9.29.0.40",   # NVIDIA official runtime wheel (NVIDIA cuDNN SLA)
+    "av==18.0.0",  # BSD-3; PyAV 19 removed av.open(metadata_errors=...) used by faster-whisper 1.2.1
+    "numpy>=2,<3",
+    "soundfile==0.13.1",
+]
+
+[tool.uv]
+package = false
+

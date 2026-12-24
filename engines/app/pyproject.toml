@@ -1,0 +1,21 @@
+[project]
+name = "zerovoice-app"
+version = "0.1.0"
+description = "Zero Voice desktop UI process (no torch). Talks to the engine worker in envs\\qwen3tts."
+requires-python = "==3.12.*"
+dependencies = [
+    "PySide6-Essentials>=6.11,<6.12",  # LGPL-3.0 (dynamic linking); Qt Widgets/Gui/Core/Svg
+    "sounddevice>=0.5,<0.6",           # MIT; bundles PortAudio (MIT) on Windows
+    "numpy>=2,<3",                     # BSD-3
+    "soundfile==0.13.1",               # BSD-3 (libsndfile LGPL, bundled)
+    "psutil>=7,<8",                    # BSD-3
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<9",                    # MIT
+    "pytest-qt>=4.4,<5",               # MIT
+]
+
+[tool.uv]
+package = false

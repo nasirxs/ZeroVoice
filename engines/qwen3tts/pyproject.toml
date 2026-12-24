@@ -1,0 +1,26 @@
+[project]
+name = "zv-engine-qwen3tts"
+version = "0.0.1"
+description = "Zero Voice engine environment: Qwen3-TTS (Apache-2.0)"
+requires-python = "==3.12.*"
+dependencies = [
+    "torch==2.11.0",
+    "torchaudio==2.11.0",
+    "qwen-tts==0.1.1",
+    "numpy",
+    "soundfile",
+    "hf-xet==1.8.0",  # Hugging Face Xet storage client; plain HTTP downloads of these repos stalled
+    "wavmark==0.0.3",  # MIT; OpenVoice output watermark (weights loaded locally, weights_only)
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+torchaudio = { index = "pytorch-cu130" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

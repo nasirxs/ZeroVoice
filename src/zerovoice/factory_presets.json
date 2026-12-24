@@ -1,0 +1,47 @@
+{
+  "_note": "Public factory style presets (Phase 6H-B). Voice-independent: they apply to whichever of the user's own consented voices is selected. Used when no personal style_presets.json exists; personal presets are never distributed.",
+  "presets": {
+    "podcast_pro": {
+      "name": "Podcast Pro",
+      "style": "podcast",
+      "generation": {
+        "mode": "paced",
+        "seed": 1234,
+        "sampling_overrides": "none (model defaults)",
+        "sentence_pause_s": 0.32,
+        "sentence_seed_rule": "seed + sentence index",
+        "silence_trim": {
+          "rel_db": -45.0,
+          "margin_s": 0.04
+        },
+        "text_shaping": "punctuation only (commas/full stops/exclamations for phrasing; words unchanged)"
+      },
+      "mastering": {
+        "preset": "podcast_pro",
+        "channels": "stereo"
+      },
+      "default": true,
+      "alternate_seeds": [
+        5678
+      ]
+    },
+    "viral_hook": {
+      "name": "Viral Hook",
+      "style": "hook",
+      "generation": {
+        "mode": "single",
+        "seed": 1234,
+        "sampling_overrides": "none (model defaults)",
+        "sentence_pause_s": null,
+        "sentence_seed_rule": null,
+        "silence_trim": null,
+        "text_shaping": "none"
+      },
+      "mastering": {
+        "preset": "viral_hook",
+        "channels": "stereo"
+      },
+      "default": true
+    }
+  }
+}

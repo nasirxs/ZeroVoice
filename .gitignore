@@ -1,0 +1,97 @@
+# --- Private voice data and generated audio ---
+voice_samples/
+output/
+voices/
+recordings/
+samples/
+references/
+outputs/
+generated/
+exports/
+benchmarks/audio/
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.aif
+*.aac
+*.m4a
+*.ogg
+*.opus
+*.wma
+*.aup
+*.aup3
+*.aup4
+*.aup3-shm
+*.aup3-wal
+
+# --- Models, weights, caches ---
+models/
+cache/
+checkpoints/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+.cache/
+huggingface/
+
+# --- Environments and tools ---
+envs/
+tools/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+target/
+dist/
+build/
+
+# --- Credentials ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials*.json
+.claude/settings.local.json
+
+# --- Large binaries / archives ---
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.exe
+*.msi
+*.dll
+
+# --- OS / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# --- Zero Voice user data (projects, voices, personal presets) ---
+projects/
+*.zvproj
+*.zvprofile
+*.recording.json
+*.npy
+src/zerovoice/style_presets.json
+zerovoice.layout.json
+
+# --- Machine-specific app files ---
+config/
+*.lnk
+
+# Local AI assistant settings
+.claude/

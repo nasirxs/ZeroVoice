@@ -1,0 +1,5 @@
+{
+ "schema": "zerovoice.release-sources/1",
+ "_note": "No official Zero Voice release feed exists yet. Feeds are configured per installation in Settings > Components & Updates (an HTTPS URL or a local folder / file). Format: INSTALLER.md, 'Release feed'.",
+ "feeds": {"stable": "", "experimental": ""}
+}
